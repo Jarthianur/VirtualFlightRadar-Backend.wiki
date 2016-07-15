@@ -2,6 +2,13 @@ Requirements:
 * g++ compiler version 4.9
 
 Setup:
+* configure APRSC to run local:
+  * edit Your config file (the one for ogn stuff)
+    
+    > APRS:<br>
+{ Call="...";     # APRS callsign (max. 9 characters)<br>
+  Server="localhost:14580"; #APRS Server<br>
+} ;
 
 Build:
 * Build on target system (e.g. RaspPi):
