@@ -1,5 +1,6 @@
 Requirements:
-* g++ compiler version 4.9
+* GNU compiler g++ version 4.9 for target system
+* GNU make
 
 Setup:
 * install 
