@@ -2,13 +2,15 @@ Requirements:
 * g++ compiler version 4.9
 
 Setup:
-* configure APRSC to run local:
-  * edit Your config file (the one for ogn stuff)
-    
-    > APRS:<br>
-{ Call="...";     # APRS callsign (max. 9 characters)<br>
-  Server="localhost:14580"; #APRS Server<br>
-} ;
+* install 
+  * NTPD
+  * (GPSD (and GPS utilities))
+  * RTLSDR
+  * OGN-rf/decode
+  * APRSC
+  * ADS-B receiver
+  * all required steps can be found [here](https://github.com/rueckwaertsflieger/AMVR/wiki)
+* build VFR-B
 
 Build:
 * Build on target system (e.g. RaspPi):
@@ -31,4 +33,12 @@ Configure:
  * to run this immediately after boot:
   * edit "/etc/rc.local"
     * enter "./{path to binary} -c {path to config file} > {path to log file} &" before "exit 0"
+
+* configure APRSC to run local:
+  * edit Your config file (the one for ogn stuff)
+    
+      > APRS:<br>
+{ Call="...";     # APRS callsign (max. 9 characters)<br>
+  Server="localhost:14580"; #APRS Server<br>
+} ;
 
