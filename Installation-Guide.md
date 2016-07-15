@@ -1,17 +1,14 @@
 Requirements:
 * GNU compiler g++ version 4.9 for target system
 * GNU make
-
-Setup:
-* install 
+* installation of
   * NTPD
-  * (GPSD (and GPS utilities))
+  * GPSD (and GPS utilities)
   * RTLSDR
   * OGN-rf/decode
   * APRSC
   * ADS-B receiver
   * all required steps can be found [here](https://github.com/rueckwaertsflieger/AMVR/wiki)
-* build VFR-B
 
 Build:
 * Build on target system (e.g. RaspPi):
@@ -27,10 +24,9 @@ Build:
  4. run "make"
 
 Configure:
- 1. copy binary from "bin" to target directory
- 2. copy properties.conf to target directory
- 3. enter appropriate values to properties.conf
-
+ * copy binary from "bin" and properties.conf to target directory<br>(if You want to change the directory)
+ * enter appropriate values to properties.conf,<br>all parameters should be self explanatory
+    
  * to run this immediately after boot:
   * edit "/etc/rc.local"
     * enter "./{path to binary} -c {path to config file} > {path to log file} &" before "exit 0"
@@ -42,4 +38,7 @@ Configure:
 { Call="...";     # APRS callsign (max. 9 characters)<br>
   Server="localhost:14580"; #APRS Server<br>
 } ;
+
+  * edit Your aprsc config file
+    * find "Uplink ... tcp ..." and comment out all those lines
 
