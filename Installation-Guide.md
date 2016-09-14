@@ -12,19 +12,19 @@ Requirements:
 
 Build:
 * Build on target system (e.g. RaspPi):
- 1. copy project folder
+ 1. copy project
  2. go into "bin" folder
  3. run "make"
 
 * Build via cross compiler:
- 1. copy project folder
+ 1. copy project
  2. go into "bin" folder
  3. edit "sources.mk"
    * change "CXX" value to cross compiler path
  4. run "make"
 
 Configure:
- * copy binary from "bin" and properties.conf to target directory<br>(if You want to change the directory)
+ * copy binary from "bin" and properties.conf to target directory<br>(optional)
  * enter appropriate values to properties.conf,<br>all parameters should be self explanatory
     
  * to run this immediately after boot:
@@ -40,5 +40,5 @@ Configure:
 } ;
 
   * edit Your aprsc config file
-    * find "Uplink ... tcp ..." and comment out all those lines
+    * find "Uplink ... tcp ..." and comment out/remove all those lines
 
